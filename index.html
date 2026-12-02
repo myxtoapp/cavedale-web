@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cavedale woods &amp; resin</title>
+  <meta name="description" content="Muebles y piezas de madera y resina epoxi. Cavedale woods &amp; resin.">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-180.png">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="saltar" href="#piezas">Saltar al catálogo</a>
+
+  <header class="cabecera">
+    <a href="#inicio" aria-label="Cavedale, inicio">
+      <img class="logo-img logo-claro" src="img/logos/logo-blanco.svg" alt="Cavedale woods &amp; resin" width="200" height="108">
+      <img class="logo-img logo-oscuro" src="img/logos/logo-verde.svg" alt="Cavedale woods &amp; resin" width="200" height="108">
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="#piezas">Piezas</a>
+      <a href="#pagar">Pagar</a>
+      <a href="https://www.instagram.com/cavedale.resin/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img class="hero-foto" src="img/mesa-rio.jpg" alt="Mesa de río de madera y resina epoxi en un taller, con tableros de madera al fondo." width="1068" height="1600">
+      <div class="hero-velo" aria-hidden="true"></div>
+      <div class="hero-contenido">
+        <img class="hero-logo" src="img/logos/logo-blanco.svg" alt="Cavedale woods &amp; resin" width="420" height="227">
+        <p class="hero-frase">Muebles y piezas de madera y resina epoxi.</p>
+        <a class="boton boton-claro" href="#piezas">Ver las piezas</a>
+      </div>
+    </section>
+
+    <section class="seccion" id="piezas">
+      <div class="seccion-int">
+        <p class="seccion-kicker">Catálogo</p>
+        <h2>Las piezas</h2>
+        <p class="seccion-intro">Mesas y tablas de madera y resina.</p>
+        <div class="catalogo" id="catalogo"></div>
+      </div>
+    </section>
+
+    <section class="seccion" id="pagar">
+      <div class="seccion-int">
+        <p class="seccion-kicker">Pago seguro</p>
+        <h2>Pagar con PayPal</h2>
+        <div class="pagar-caja">
+          <a class="pagar-qr" data-paypal-link href="https://www.paypal.me/AlejandroCavedale" target="_blank" rel="noopener noreferrer">
+            <img src="img/paypal-qr.png" alt="Código QR de PayPal a nombre de Alejandro Cavedale, alternativa para pagar desde el móvil." width="840" height="1056">
+          </a>
+          <div>
+            <p>El pago se realiza en PayPal, a nombre de Alejandro Cavedale, con el importe de la pieza. Indica el nombre de la mesa en el concepto o en la nota.</p>
+            <p>El botón «Comprar con PayPal» de cada ficha abre el pago con el importe de esa pieza. El código QR es una alternativa para pagar desde el móvil; si lo usas, indica también el importe.</p>
+            <p>El IVA y los gastos de envío se confirman con el taller si no constan.</p>
+            <p class="aviso-pago">El cobro se hace siempre en PayPal, nunca en esta página. Aquí no se piden datos de tarjeta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie" id="contacto">
+    <div class="pie-int">
+      <div class="pie-marca">
+        <img src="img/logos/logo-blanco.svg" alt="Cavedale woods &amp; resin" width="180" height="97">
+        <p>Muebles y piezas de madera y resina epoxi.</p>
+        <p class="pie-legal-datos">
+          <span>[nombre o razón social] <em class="plantilla-pendiente">Pendiente</em></span>
+          <span>[NIF] <em class="plantilla-pendiente">Pendiente</em></span>
+          <span>[dirección] <em class="plantilla-pendiente">Pendiente</em></span>
+          <span>[email] <em class="plantilla-pendiente">Pendiente</em></span>
+          <span>[teléfono] <em class="plantilla-pendiente">Pendiente</em></span>
+        </p>
+      </div>
+      <div>
+        <nav class="pie-nav" aria-label="Información legal">
+          <a href="aviso-legal.html">Aviso legal</a>
+          <a href="privacidad.html">Privacidad</a>
+          <a href="envios.html">Envíos y devoluciones</a>
+          <a href="https://www.instagram.com/cavedale.resin/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+        <p class="pie-copy">El pago se realiza en PayPal, a nombre de Alejandro Cavedale, con el importe de la pieza. Indica el nombre de la mesa en el concepto o en la nota. El IVA y los gastos de envío se confirman con el taller si no constan. En esta página no se piden datos de tarjeta.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/tienda.js"></script>
+</body>
+</html>

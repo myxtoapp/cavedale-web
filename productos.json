@@ -1,0 +1,58 @@
+{
+  "productos": [
+    {
+      "id": "rio-en-movimiento",
+      "nombre": "Río en movimiento",
+      "descripcion": "Mesa de despacho o salón fabricada en madera de castaño estacionada, con río de resina epoxi transparente, pigmentada en un suave…",
+      "medidas": "Consultar",
+      "precio": "1.250,00 €",
+      "foto": "img/productos/01-rio-en-movimiento.jpg",
+      "paypal": ""
+    },
+    {
+      "id": "cedro-y-azul",
+      "nombre": "Cedro y azul",
+      "descripcion": "Mesa de salón fabricada en madera de cedro estacionada y resina epoxi azul cielo semi-transparente. Patas de hierro en negro…",
+      "medidas": "Consultar",
+      "precio": "1.300,00 €",
+      "foto": "img/productos/02-cedro-y-azul.jpg",
+      "paypal": ""
+    },
+    {
+      "id": "cascada-y-reloj",
+      "nombre": "Cascada y reloj",
+      "descripcion": "Mesa Cascada en madera de almendro estacionada, con resina epoxi negra y su reloj en juego.",
+      "medidas": "90 × 40 cm × 45 cm de alto",
+      "precio": "700,00 €",
+      "foto": "img/productos/03-cascada-y-reloj.jpg",
+      "paypal": ""
+    },
+    {
+      "id": "rio-verde",
+      "nombre": "Río verde",
+      "descripcion": "Mesa de salón fabricada en madera de nogal estacionada, con río de resina epoxi cristal pigmentada en distintos verdes y…",
+      "medidas": "Consultar",
+      "precio": "1.150,00 €",
+      "foto": "img/productos/04-rio-verde.jpg",
+      "paypal": ""
+    },
+    {
+      "id": "olivo-y-blanco-nacar",
+      "nombre": "Olivo y blanco nácar",
+      "descripcion": "Tabla para escritorio o mesa en madera de olivo estacionada, con resina epoxi con perlas nácar.",
+      "medidas": "125 × 60 cm…",
+      "precio": "600,00 €",
+      "foto": "img/productos/05-olivo-y-blanco-nacar.jpg",
+      "paypal": ""
+    },
+    {
+      "id": "olivo-y-negro-traslucido",
+      "nombre": "Olivo y negro traslúcido",
+      "descripcion": "Conjunto de mesas confeccionadas en madera de olivo estacionada y resina epoxi color negro traslúcido. Bases de hierro en negro mate.",
+      "medidas": "Consultar",
+      "precio": "2.400,00 €",
+      "foto": "img/productos/06-olivo-y-negro-traslucido.jpg",
+      "paypal": ""
+    }
+  ]
+}
