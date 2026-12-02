@@ -406,6 +406,9 @@ a:hover { color: var(--cobre); }
   color: rgba(232,239,233,0.4);
 }
 
+.boton-encargo { width: auto; text-decoration: none; }
+.encargos-tel { margin: 0.9rem 0 0; color: var(--tinta-suave); }
+
 /* Páginas legales */
 .pagina { padding: 7.5rem 1.25rem 4rem; }
 .pagina-int { width: min(40rem, 100%); margin: 0 auto; }
