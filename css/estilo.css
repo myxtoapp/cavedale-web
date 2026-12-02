@@ -396,6 +396,16 @@ a:hover { color: var(--cobre); }
   color: rgba(232,239,233,0.6);
 }
 
+.pie-powered {
+  width: min(var(--max), 100%);
+  margin: 1.5rem auto 0;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-align: center;
+  color: rgba(232,239,233,0.4);
+}
+
 /* Páginas legales */
 .pagina { padding: 7.5rem 1.25rem 4rem; }
 .pagina-int { width: min(40rem, 100%); margin: 0 auto; }
