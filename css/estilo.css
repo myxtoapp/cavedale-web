@@ -284,9 +284,123 @@ a:hover { color: var(--cobre); }
   display: block;
   background: #e4d8c8;
 }
+
 .ficha-foto img {
   width: 100%;
   height: auto;
+}
+
+/* Carrusel de fotos (productos con varias imágenes) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.ficha-foto--carrusel {
+  position: relative;
+}
+.carrusel {
+  position: relative;
+  background: #e4d8c8;
+}
+.carrusel-pista {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.carrusel-pista::-webkit-scrollbar { display: none; }
+.carrusel-pista.is-saltando { scroll-snap-type: none; }
+.carrusel-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  margin: 0;
+  aspect-ratio: 3 / 2;
+  background: #e4d8c8;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  overflow: hidden;
+}
+.carrusel-slide picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.ficha-foto--carrusel .carrusel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.carrusel-btn {
+  display: none;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(251, 247, 241, 0.92);
+  color: var(--bosque);
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 6px rgba(5, 38, 18, 0.18);
+}
+.carrusel-btn svg { width: 1.15rem; height: 1.15rem; display: block; }
+.carrusel-btn--prev { left: 0.6rem; }
+.carrusel-btn--next { right: 0.6rem; }
+.carrusel-btn:hover { background: var(--blanco); }
+.carrusel-btn:focus-visible,
+.carrusel-punto:focus-visible,
+.carrusel-pista:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
+}
+.carrusel-puntos {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.7rem;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  pointer-events: none;
+}
+.carrusel-punto {
+  pointer-events: auto;
+  width: 0.55rem;
+  height: 0.55rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow: 0 0 0 1px rgba(5, 38, 18, 0.2);
+  cursor: pointer;
+}
+.carrusel-punto[aria-current="true"] {
+  background: var(--blanco);
+  transform: scale(1.2);
+}
+@media (min-width: 700px) {
+  .carrusel-btn { display: flex; }
 }
 .ficha-cuerpo { padding: 1.25rem 1.2rem 1.5rem; display: flex; flex-direction: column; gap: 0.55rem; flex: 1; }
 .ficha-nombre {

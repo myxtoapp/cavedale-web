@@ -43,7 +43,34 @@
       "medidas": "125 × 60 cm…",
       "precio": "600,00 €",
       "foto": "img/productos/05-olivo-y-blanco-nacar.jpg",
-      "paypal": ""
+      "paypal": "",
+      "fotos": [
+        {
+          "src": "img/productos/05-olivo-y-blanco-nacar.jpg",
+          "webp": "img/productos/05-olivo-y-blanco-nacar.webp",
+          "alt": "Olivo y blanco nácar, mesa de olivo y resina nácar en un despacho."
+        },
+        {
+          "src": "img/productos/05-olivo-y-blanco-nacar-angulo.jpg",
+          "webp": "img/productos/05-olivo-y-blanco-nacar-angulo.webp",
+          "alt": "Olivo y blanco nácar, vista de la mesa completa en ángulo."
+        },
+        {
+          "src": "img/productos/05-olivo-y-blanco-nacar-superior.jpg",
+          "webp": "img/productos/05-olivo-y-blanco-nacar-superior.webp",
+          "alt": "Olivo y blanco nácar, vista superior del tablero."
+        },
+        {
+          "src": "img/productos/05-olivo-y-blanco-nacar-canto.jpg",
+          "webp": "img/productos/05-olivo-y-blanco-nacar-canto.webp",
+          "alt": "Olivo y blanco nácar, detalle del canto y la resina nácar."
+        },
+        {
+          "src": "img/productos/05-olivo-y-blanco-nacar-canto-2.jpg",
+          "webp": "img/productos/05-olivo-y-blanco-nacar-canto-2.webp",
+          "alt": "Olivo y blanco nácar, detalle del canto de la madera y la resina."
+        }
+      ]
     },
     {
       "id": "olivo-y-negro-traslucido",
